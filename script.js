@@ -188,7 +188,7 @@ const missionData = {
         title: "Personal Portfolio",
         description: "An interactive gaming-inspired portfolio showcasing my education, skills and projects.",
         tech: "HTML | CSS | JavaScript",
-        link: "#home"
+        link: "https://github.com/Shivani2046/portfolio"
     },
 
     security: {
